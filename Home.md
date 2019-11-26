@@ -1,5 +1,5 @@
 Welcome to the OnBoardingApp wiki!
 
-<img src="https://github.com/3bdelaziz/OnBoardingApp/blob/master/Android%20Emulator%201.png" width=200>
-<img src="https://github.com/3bdelaziz/OnBoardingApp/blob/master/Android%20Emulator%201.png" width=200>
-<img src="https://github.com/3bdelaziz/OnBoardingApp/blob/master/Android%20Emulator%201.png" width=200>
+<img src="https://github.com/3bdelaziz/OnBoardingApp/blob/master/Android%20Emulator%201.png" width=250>
+<img src="https://github.com/3bdelaziz/OnBoardingApp/blob/master/Android%20Emulator%201.png" width=250>
+<img src="https://github.com/3bdelaziz/OnBoardingApp/blob/master/Android%20Emulator%201.png" width=250>
